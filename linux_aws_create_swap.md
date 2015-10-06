@@ -1,4 +1,4 @@
-How to create swap in an AWS Linux server
+Linux AWS - How to create swap
 -----------
 
 If you want more than 1024MB, edit count variable.
