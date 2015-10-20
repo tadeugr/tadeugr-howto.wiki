@@ -22,5 +22,5 @@ $ rvm list known
 Install last Ruby versions:
 
 ```
-$ rvm instlal ruby-head
+$ rvm install ruby-head
 ```
