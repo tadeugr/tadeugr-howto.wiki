@@ -1,6 +1,7 @@
 This scenario illustrates repairing the system keyspace and local table. Use as reference and adapt to your reality.
 
 ** Watchout ** 
+
 Every command here may take a while depending on the database size, so take care to not loose the SSH connection (you can use tmux or screen);
 
 == Diagnostics
@@ -30,6 +31,7 @@ Stop Cassandra process:
 # service cassandra stop
 
 ** Watchout ** 
+
 Do this ONLY if you have sufficient redundancy measures in place in your cluster (see important context above). It’s also a good idea to check the status of your apps (connection pools, reconnection handlers, etc.) and other nodes in the Cassandra cluster (load, logs, etc.) to make sure they’re able to handle this node going offline.
 
 Run the offline version of nodetool scrub:
@@ -37,6 +39,7 @@ Run the offline version of nodetool scrub:
 # sstablescrub system local
 
 ** Watchout** 
+
 system local are keyspace and table name respectively that were found in /var/log/cassandra/system.log. Change according to your needs;
 
 The sstablescrub system local command outputs the following information:
@@ -63,6 +66,7 @@ Also, the sstablescrub command change the SSTables files owner, so you need to r
 # chown -R cassandra:cassandra /var/lib/cassandra/data/system/local-7ad54392bcdd35a684174e047860b377
 
 ** Watchout** 
+
 Change the path according your needs.
 
 Try to start Cassandra:
@@ -74,6 +78,7 @@ Run nodetool repair command:
 # nodetool repair system local
 
 ** Watchout** 
+
 Change the the keyspace and table name according to your needs.
 
 Check the logs and if everything is OK.
@@ -90,6 +95,7 @@ Move the corrupted files to backup folder:
 # mv /var/lib/cassandra/data/system/local-7ad54392bcdd35a684174e047860b377/system-local-ka-40* /root/BKP/
 
 ** Watchout ** 
+
 Change paths according to your needs;
 The files you must move are all files that are in same level of snapshot folder, for example:
 
@@ -120,3 +126,9 @@ Try to start Cassandra:
 Run nodetool repair command:
 
 # nodetool repair system local
+
+== References
+https://engineering.gosquared.com/dealing-corrupt-sstable-cassandra
+http://docs.datastax.com/en/cassandra/1.2/cassandra/tools/toolsSSTableScrub_t.html
+http://docs.datastax.com/en/cassandra/1.2/cassandra/tools/toolsNodetool_r.html
+https://issues.apache.org/jira/browse/CASSANDRA-8330
