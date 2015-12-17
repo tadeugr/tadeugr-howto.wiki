@@ -129,6 +129,9 @@ Run nodetool repair command:
 
 == References
 https://engineering.gosquared.com/dealing-corrupt-sstable-cassandra
+
 http://docs.datastax.com/en/cassandra/1.2/cassandra/tools/toolsSSTableScrub_t.html
+
 http://docs.datastax.com/en/cassandra/1.2/cassandra/tools/toolsNodetool_r.html
+
 https://issues.apache.org/jira/browse/CASSANDRA-8330
