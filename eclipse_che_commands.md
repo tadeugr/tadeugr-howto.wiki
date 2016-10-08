@@ -1,3 +1,7 @@
+# Bitnami Amazon EC2 Instanaces
+
+https://bitnami.com/cloud/bitnami-applications-in-the-cloud
+
 # Simple startup script
 ```bash
 
