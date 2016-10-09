@@ -9,14 +9,14 @@ https://bitnami.com/cloud/bitnami-applications-in-the-cloud
 set -e
 
 export PATH=/sbin:/bin:/usr/sbin:/usr/bin:/usr/local/sbin:/usr/local/bin
-export CHE_HOST_IP=$2
+CHE_HOST_IP=$2
+if [ -z $CHE_HOST_IP ]
+then
+	CHE_HOST_IP='dig +short myip.opendns.com @resolver1.opendns.com'
+fi
+export CHE_HOST_IP
 
 start(){
-	if [ -z $CHE_HOST_IP ]
-	then
-		echo "\nERROR: CHE_HOST_IP not set\n"
-		exit 1
-	fi
 	che start
 }
 
