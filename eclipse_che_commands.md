@@ -10,7 +10,6 @@ https://bitnami.com/cloud/bitnami-applications-in-the-cloud
 
 # Simple startup script
 ```bash
-
 #!/bin/sh
 set -e
 
@@ -18,38 +17,36 @@ export PATH=/sbin:/bin:/usr/sbin:/usr/bin:/usr/local/sbin:/usr/local/bin
 CHE_HOST_IP=$2
 if [ -z $CHE_HOST_IP ]
 then
-	CHE_HOST_IP='dig +short myip.opendns.com @resolver1.opendns.com'
+    CHE_HOST_IP=$(dig +short myip.opendns.com @resolver1.opendns.com)
 fi
 export CHE_HOST_IP
 
 start(){
-	che start
+    che start
 }
 
 stop(){
-	che stop
+    che stop
 }
 
 case "$1" in
-	start)
-		start
-		;;
+    start)
+        start
+        ;;
 
-	stop)
-		stop
-		;;
+    stop)
+        stop
+        ;;
 
-	restart)
-		stop
-		sleep 3
-		start
-		;;
+    restart)
+        stop
+        sleep 3
+        start
+        ;;
 
-	*)
-		echo "Usage: service che {start|stop}"
-		exit 1
-		;;
+    *)
+        echo "Usage: service che {start|stop}"
+        exit 1
+        ;;
 esac
-
-
 ```
