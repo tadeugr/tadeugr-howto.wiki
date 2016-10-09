@@ -9,6 +9,10 @@ apt-cache policy docker-engine
 apt-get -y install linux-image-extra-$(uname -r) linux-image-extra-virtual
 ```
 
+```bash
+reboot
+```
+
 # Connect to a container bash
 ```php
 docker exec -it 7898bb45167a /bin/bash
