@@ -1,3 +1,9 @@
+# Install
+```bash
+curl -sL https://raw.githubusercontent.com/eclipse/che/master/che.sh > /usr/local/bin/che
+chmod +x /usr/local/bin/che
+```
+
 # Bitnami Amazon EC2 Instanaces
 
 https://bitnami.com/cloud/bitnami-applications-in-the-cloud
