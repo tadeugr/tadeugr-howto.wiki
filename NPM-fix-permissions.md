@@ -1,7 +1,9 @@
-Option 1: Change the permission to npm's default directory
+#Option 1: Change the permission to npm's default directory
 
 Find the path to npm's directory:
+```
 npm config get prefix
+```
 
 For many systems, this will be /usr/local.
 
