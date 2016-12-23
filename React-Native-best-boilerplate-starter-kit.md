@@ -7,4 +7,6 @@
 * React Native Redux Starter Kit: [https://github.com/LeoLeBras/react-native-redux-starter-kit](https://github.com/LeoLeBras/react-native-redux-starter-kit)
 * React Native Starter App: [https://github.com/mcnamee/react-native-starter-app](https://github.com/mcnamee/react-native-starter-app) 
 
-Source: [https://www.icicletech.com/blog/react-native-starter-kits](https://www.icicletech.com/blog/react-native-starter-kits)
+Source:
+* [https://www.icicletech.com/blog/react-native-starter-kits](https://www.icicletech.com/blog/react-native-starter-kits)
+* [https://habd.as/awesome-react-boilerplates/](https://habd.as/awesome-react-boilerplates/)
