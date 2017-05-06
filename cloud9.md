@@ -7,6 +7,6 @@
 
 # Magento base URL
 
-`http://workspace-user.c9users.io:80/`
+`update core_config_data set value = 'http://workspace-user.c9users.io:80/' where path = 'web/unsecure/base_url';`
 
-`https://workspace-user.c9users.io:443/`
+`update core_config_data set value = 'https://workspace-user.c9users.io:443/' where path = 'web/secure/base_url';`
