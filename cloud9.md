@@ -284,3 +284,7 @@ header("HTTP/1.0 500 MY CUSTOM MESSAGE");
 ```
 
 So it not possible to get a custom message using ajax scripts, for example. 
+
+## SSL
+
+There is a problem with port forwarding and SSL.
