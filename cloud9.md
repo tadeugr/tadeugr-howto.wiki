@@ -262,3 +262,25 @@
 `update core_config_data set value = 'http://workspace-user.c9users.io:80/' where path = 'web/unsecure/base_url';`
 
 `update core_config_data set value = 'https://workspace-user.c9users.io:443/' where path = 'web/secure/base_url';`
+
+# Issues
+
+## SMTP
+
+https://community.c9.io/t/how-can-i-send-email-from-my-app/1262
+
+https://community.c9.io/t/cant-send-email-from-workspace/4850
+
+https://community.c9.io/t/phpmailer-library-smtp-class-blocked/7033
+
+## It is not possible to customize error HTTP error message
+
+This PHP spinet does not work
+```
+
+<?php
+header("HTTP/1.0 500 MY CUSTOM MESSAGE");
+
+```
+
+So it not possible to get a custom message using ajax scripts, for example. 
