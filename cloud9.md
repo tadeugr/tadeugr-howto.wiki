@@ -288,3 +288,5 @@ So it not possible to get a custom message using ajax scripts, for example.
 ## SSL
 
 There is a problem with port forwarding and SSL.
+
+## Only open up to 8MB files 
