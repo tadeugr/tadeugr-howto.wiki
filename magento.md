@@ -14,4 +14,4 @@ If needed update it (or change the config in Admin):
 UPDATE `core_config_data` SET `value` = '04014,04510' WHERE `core_config_data`.`path` = 'carriers/pedroteixeira_correios/postmethods';
 ```
 
-**CHECK THE SERVICES IDs FIRST**
+_CHECK THE SERVICES IDs FIRST_
