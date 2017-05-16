@@ -14,6 +14,15 @@ apt-get -y install docker-engine
 ```bash
 reboot
 ```
+# Install LAMP with persistent mysql
+
+```
+mkdir my_lamp_docker
+cd my_lamp_docker
+mkdir app
+mkdir mysql
+sudo docker run -i -t -p "80:80" -v ${PWD}/app:/app -v ${PWD}/mysql:/var/lib/mysql mattrayner/lamp:latest
+```
 
 # Connect to a container bash
 ```php
