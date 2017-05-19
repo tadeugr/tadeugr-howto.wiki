@@ -1,10 +1,10 @@
 # .htaccess HTTPS conf
 
-`SetEnvIf HTTPS On HTTPS=on`
-
-`SetEnvIf X-Forwarded-Proto https HTTPS=on`
-
 ```
+SetEnvIf HTTPS On HTTPS=on
+
+SetEnvIf X-Forwarded-Proto https HTTPS=on
+
 ############################################
 ## uncomment these lines for CGI mode
 ## make sure to specify the correct cgi php binary file name
