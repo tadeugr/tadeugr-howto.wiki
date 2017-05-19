@@ -308,4 +308,10 @@ sudo cp /etc/apache2/envvars.bak /etc/apache2/envvars
 # Install MySQL 5.7
 
 ```
+## wget http://dev.mysql.com/get/mysql-apt-config_0.6.0-1_all.deb
+wget https://dev.mysql.com/get/mysql-apt-config_0.8.6-1_all.deb
+sudo dpkg -i mysql-apt-config_0.8.6-1_all.deb
+sudo apt-get update
+sudo apt-get install mysql-server
+mysql_upgrade -u root -p --force
 ```
