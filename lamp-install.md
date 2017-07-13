@@ -5,7 +5,7 @@ apt-get install mysql-server default-libmysqlclient-dev apache2 apache2-dev
 
 # Install PHP 7
 
-**WARNING:** in this tutorial PHP 7 will be installed but will **not** run on Apache. It is installed only to download library dependencies. If you are willing to run two versions of PHP at the same, you have to run of them as module and the other one as FCGI. 
+**WARNING:** in this tutorial PHP 7 will be installed but will **not** run on Apache. It is installed only to download library dependencies. If you are willing to run two versions of PHP at the same time, you have to run of them as module and the other one as FCGI. Also, check out [https://github.com/phpbrew/phpbrew](https://github.com/phpbrew/phpbrew)
 
 ```
 apt-get install \
