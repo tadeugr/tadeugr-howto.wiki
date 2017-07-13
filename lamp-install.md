@@ -26,15 +26,64 @@
 apt-get install mysql-server default-libmysqlclient-dev apache2 apache2-dev
 ```
 
-apt-get install libapache2-mod-php php-gettext php-pear php-cli php-common php-curl php-dev php-fpm php-gd php-intl php-json php-mcrypt php-mysql php-mysqlnd php-readline php-sqlite3 php-tidy php-xmlrpc php-xsl
+# Install PHP 7
+```
+apt-get install \
+libapache2-mod-php \
+php-gettext \
+php-pear \
+php-cli \
+php-common \
+php-curl \
+php-dev \
+php-fpm \
+php-gd \
+php-intl \
+php-json \
+php-mcrypt \
+php-mysql \
+php-mysqlnd \
+php-readline \
+php-sqlite3 \
+php-tidy \
+php-xmlrpc \
+php-xsl
+```
+# Install extra packages and dev headers
+```
+apt-get install \
+libpng-dev \
+libmcrypt-dev \
+libreadline-dev \
+libtidy-dev \
+libxslt1-dev \
+libsslcommon2 \
+libsslcommon2-dev \
+apache2-ssl-dev \
+libxml2 \
+libxml2-dev \
+libcurl4-openssl-dev
+```
 
-apt-get install libpng-dev libmcrypt-dev libreadline-dev libtidy-dev libxslt1-dev libsslcommon2 libsslcommon2-dev apache2-ssl-dev libxml2 libxml2-dev libcurl4-openssl-dev
+# Curl fix
 
+Curl changed its place, so it is necessary to create a symbolic link
+
+```
 cd /usr/local/include
 
 ln -s /usr/include/x86_64-linux-gnu/curl curl
+```
 
+# Compile PHP
 
+Download PHP source code:
+
+[http://php.net/downloads.php](http://php.net/downloads.php)
+
+Extract the package, `cd` to the extracted folder, and configure it:
+
+```
 ./configure \
 --prefix=/usr/local/php-5.5.38 \
 --with-apxs2 \
@@ -49,3 +98,4 @@ ln -s /usr/include/x86_64-linux-gnu/curl curl
 --with-tidy \
 --with-xmlrpc \
 --with-xsl
+```
