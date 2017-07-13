@@ -98,6 +98,11 @@ Install compiled PHP
 make install
 ```
 
+Copy `php.ini` file:
+```
+cp php.ini-production /usr/local/php-5.5.38/etc/php.ini
+```
+
 Make sure the Apache module is loaded:
 ```
 a2enmod php5
