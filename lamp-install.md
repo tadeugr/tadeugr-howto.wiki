@@ -1,26 +1,3 @@
-3  apt-get install aptitude
-10  apt-get install libapache2-mod-php
-12  apt-get install php-mysql
-19  apt-get install mysql-server
-21  apt-get install mysql-server
-22  apt-get install apache2
-25  apt-get install apache2 apache2-dev
-27  apt-get install default-libmysqlclient-dev
-61  apt-get install libapache2-mod-php5 php-gettext php-pear php-cli php-common php-curl php-dev php-fpm php-gd php-intl php-json php-mcrypt \        
-67  apt-get install libapache2-mod-php5 php-gettext php-pear php-cli php-common php-curl php-dev php-fpm php-gd php-intl php-json php-mcrypt php-mysql \      
-72  apt-get install libapache2-mod-php5 php-gettext php-pear php-cli php-common php-curl php-dev php-fpm php-gd php-intl php-json php-mcrypt php-mysql php-mysqlnd php-pgsql php-readline php-sqlite php-tidy php-xmlrpc php-xsl
-74  apt-get install libapache2-mod-php php-gettext php-pear php-cli php-common php-curl php-dev php-fpm php-gd php-intl php-json php-mcrypt php-mysql php-mysqlnd php-pgsql php-readline php-sqlite php-tidy php-xmlrpc php-xsl
-76  apt-get install libapache2-mod-php php-gettext php-pear php-cli php-common php-curl php-dev php-fpm php-gd php-intl php-json php-mcrypt php-mysql php-mysqlnd php-pgsql php-readline php-sqlite3 php-tidy php-xmlrpc php-xsl
-78  apt-get install php-dev
-109  apt-get install libsslcommon2 libsslcommon2-dev apache2-ssl-dev
-112  apt-get install libxml2 libxml2-dev
-114  apt-get install libcurl3
-117  apt-get install libcurl4-openssl-dev 
-119  apt-get install libcurl4-gnutls-dev
-123  history |grep apt-get install
-124  history |grep "apt-get install"
-
-
 # Install MySQL and Apache
 ```
 apt-get install mysql-server default-libmysqlclient-dev apache2 apache2-dev
@@ -144,3 +121,10 @@ AddType application/x-httpd-php-source .phps
 #
 DirectoryIndex index.php
 ```
+
+Restart Apache:
+```
+systemctl restart apache2
+```
+
+Test it out!
