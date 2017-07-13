@@ -22,9 +22,10 @@
 
 
 # Install MySQL and Apache
-'''
+```
 apt-get install mysql-server default-libmysqlclient-dev apache2 apache2-dev
-'''
+```
+
 apt-get install libapache2-mod-php php-gettext php-pear php-cli php-common php-curl php-dev php-fpm php-gd php-intl php-json php-mcrypt php-mysql php-mysqlnd php-readline php-sqlite3 php-tidy php-xmlrpc php-xsl
 
 apt-get install libpng-dev libmcrypt-dev libreadline-dev libtidy-dev libxslt1-dev libsslcommon2 libsslcommon2-dev apache2-ssl-dev libxml2 libxml2-dev libcurl4-openssl-dev
