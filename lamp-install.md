@@ -27,6 +27,9 @@ apt-get install mysql-server default-libmysqlclient-dev apache2 apache2-dev
 ```
 
 # Install PHP 7
+
+**WARNING:** in this tutorial PHP 7 will not be installed but will **not** run on Apache. It is installed only to download library dependencies. If you are willing to run two versions of PHP at the same, you have to run of them as module and the other one as FCGI. 
+
 ```
 apt-get install \
 libapache2-mod-php \
@@ -75,7 +78,7 @@ cd /usr/local/include
 ln -s /usr/include/x86_64-linux-gnu/curl curl
 ```
 
-# Compile PHP
+# Compile PHP (5.X)
 
 Download PHP source code:
 
@@ -85,7 +88,7 @@ Extract the package, `cd` to the extracted folder, and configure it:
 
 ```
 ./configure \
---prefix=/usr/local/php-5.5.38 \
+--prefix=/usr/local/php-**X.X.XX** \
 --with-apxs2 \
 --with-curl \
 --enable-fpm \
@@ -98,4 +101,19 @@ Extract the package, `cd` to the extracted folder, and configure it:
 --with-tidy \
 --with-xmlrpc \
 --with-xsl
+```
+
+Compile it:
+```
+make
+```
+
+Disable Apache PHP 7 module:
+```
+a2dismod php7.0
+```
+
+Install compiled PHP
+```
+make install
 ```
