@@ -75,6 +75,8 @@ export CFLAGS=-O2
 --enable-intl \
 --with-mcrypt \
 --with-mysql \
+--with-pdo-mysql \
+--enable-mbstring \
 --enable-mysqlnd \
 --with-readline \
 --with-tidy \
