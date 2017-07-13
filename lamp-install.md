@@ -76,6 +76,7 @@ export CFLAGS=-O2
 --with-mcrypt \
 --with-mysql \
 --with-pdo-mysql \
+--with-mysqli \
 --enable-mbstring \
 --enable-mysqlnd \
 --with-readline \
@@ -107,6 +108,11 @@ cp php.ini-production /usr/local/php-5.5.38/lib/php.ini
 Make sure the Apache module is loaded:
 ```
 a2enmod php5
+```
+
+Enable rewrite:
+```
+a2enmod rewrite
 ```
 
 Edit Apache module config `/etc/apache2/mods-enabled/php5.load`: 
