@@ -23,46 +23,16 @@
 
 
 
-apt-get install libapache2-mod-php \
-php-gettext \
-php-pear \
-php-cli \
-php-common \
-php-curl \
-php-dev \
-php-fpm \
-php-gd \
-php-intl \
-php-json \
-php-mcrypt \
-php-mysql \
-php-mysqlnd \
-php-pgsql \
-php-readline \
-php-sqlite3 \
-php-tidy \
-php-xmlrpc \
-php-xsl
+apt-get install mysql-server default-libmysqlclient-dev apache2 apache2-dev
 
+apt-get install libapache2-mod-php php-gettext php-pear php-cli php-common php-curl php-dev php-fpm php-gd php-intl php-json php-mcrypt php-mysql php-mysqlnd php-readline php-sqlite3 php-tidy php-xmlrpc php-xsl
 
-php5     
-php5-cli 
-php5-common        
-php5-curl
-php5-dev 
-php5-fpm 
-php5-gd  
-php5-intl
-php5-json
-php5-mcrypt        
-php5-mysql         
-php5-mysqlnd       
-php5-pgsql         
-php5-readline      
-php5-sqlite        
-php5-tidy
-php5-xmlrpc        
-php5-xsl 
+apt-get install libpng-dev libmcrypt-dev libreadline-dev libtidy-dev libxslt1-dev libsslcommon2 libsslcommon2-dev apache2-ssl-dev libxml2 libxml2-dev libcurl4-openssl-dev
+
+cd /usr/local/include
+
+ln -s /usr/include/x86_64-linux-gnu/curl curl
+
 
 ./configure \
 --prefix=/usr/local/php-5.5.38 \
@@ -78,5 +48,3 @@ php5-xsl
 --with-tidy \
 --with-xmlrpc \
 --with-xsl
-
-
