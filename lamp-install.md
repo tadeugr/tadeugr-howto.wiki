@@ -88,7 +88,7 @@ Extract the package, `cd` to the extracted folder, and configure it:
 
 ```
 ./configure \
---prefix=/usr/local/php-**X.X.XX** \
+--prefix=/usr/local/php-X.X.XX \
 --with-apxs2 \
 --with-curl \
 --enable-fpm \
@@ -116,4 +116,31 @@ a2dismod php7.0
 Install compiled PHP
 ```
 make install
+```
+
+Make sure the Apache module is loaded:
+```
+a2enmod php5
+```
+
+Edit Apache module config `/etc/apache2/mods-enabled/php5.load`: 
+```
+LoadModule php5_module        /usr/lib/apache2/modules/libphp5.so
+
+#
+# Cause the PHP interpreter handle files with a .php extension.
+#
+<Files *.php>
+SetOutputFilter PHP
+SetInputFilter PHP
+LimitRequestBody 9524288
+</Files>
+AddType application/x-httpd-php .php
+AddType application/x-httpd-php-source .phps
+
+#
+# Add index.php to the list of files that will be served as directory
+# indexes.
+#
+DirectoryIndex index.php
 ```
