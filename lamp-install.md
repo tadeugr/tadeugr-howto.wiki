@@ -68,7 +68,6 @@ export CFLAGS=-O2
 
 ./configure \
 --prefix=/usr/local/php-5.5.38 \
---with-config-file-path=/usr/local/php-5.5.38/etc \
 --with-apxs2 \
 --with-curl \
 --enable-fpm \
@@ -100,7 +99,7 @@ make install
 
 Copy `php.ini` file:
 ```
-cp php.ini-production /usr/local/php-5.5.38/etc/php.ini
+cp php.ini-production /usr/local/php-5.5.38/lib/php.ini
 ```
 
 Make sure the Apache module is loaded:
