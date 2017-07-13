@@ -64,8 +64,11 @@ Download PHP source code:
 Extract the package, `cd` to the extracted folder, and configure it:
 
 ```
+export CFLAGS=-O2
+
 ./configure \
---prefix=/usr/local/php-X.X.XX \
+--prefix=/usr/local/php-5.5.38 \
+--with-config-file-path=/usr/local/php-5.5.38/etc \
 --with-apxs2 \
 --with-curl \
 --enable-fpm \
