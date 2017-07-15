@@ -5,6 +5,8 @@ _Varnis + SSL_
 
 [https://www.digitalocean.com/community/tutorials/how-to-configure-varnish-cache-4-0-with-ssl-termination-on-ubuntu-14-04](https://www.digitalocean.com/community/tutorials/how-to-configure-varnish-cache-4-0-with-ssl-termination-on-ubuntu-14-04)
 
+[https://www.smashingmagazine.com/2015/09/https-everywhere-with-nginx-varnish-apache/](https://www.smashingmagazine.com/2015/09/https-everywhere-with-nginx-varnish-apache/)
+
 # Fix debian systemd
 ```
 mkdir -p /etc/systemd/system/varnish.service.d
