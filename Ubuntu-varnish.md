@@ -1,6 +1,9 @@
 # Execute basic installation
 [http://www.hostingadvice.com/how-to/install-varnish-apache-ubuntu/](http://www.hostingadvice.com/how-to/install-varnish-apache-ubuntu/)
 
+_Varnis + SSL_
+[https://www.digitalocean.com/community/tutorials/how-to-configure-varnish-cache-4-0-with-ssl-termination-on-ubuntu-14-04](https://www.digitalocean.com/community/tutorials/how-to-configure-varnish-cache-4-0-with-ssl-termination-on-ubuntu-14-04)
+
 # Fix debian systemd
 ```
 mkdir -p /etc/systemd/system/varnish.service.d
