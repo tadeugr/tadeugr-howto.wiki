@@ -1,12 +1,6 @@
 # Execute basic installation
 [http://www.hostingadvice.com/how-to/install-varnish-apache-ubuntu/](http://www.hostingadvice.com/how-to/install-varnish-apache-ubuntu/)
 
-_Varnis + SSL_
-
-[https://www.digitalocean.com/community/tutorials/how-to-configure-varnish-cache-4-0-with-ssl-termination-on-ubuntu-14-04](https://www.digitalocean.com/community/tutorials/how-to-configure-varnish-cache-4-0-with-ssl-termination-on-ubuntu-14-04)
-
-[https://www.smashingmagazine.com/2015/09/https-everywhere-with-nginx-varnish-apache/](https://www.smashingmagazine.com/2015/09/https-everywhere-with-nginx-varnish-apache/)
-
 # Fix debian systemd
 ```
 mkdir -p /etc/systemd/system/varnish.service.d
@@ -201,3 +195,10 @@ DAEMON_OPTS="-a :80 \
 # DAEMON_OPTS=""
 ```
 
+# Varnish + SSL
+
+[https://www.digitalocean.com/community/tutorials/how-to-configure-varnish-cache-4-0-with-ssl-termination-on-ubuntu-14-04](https://www.digitalocean.com/community/tutorials/how-to-configure-varnish-cache-4-0-with-ssl-termination-on-ubuntu-14-04)
+
+[https://www.smashingmagazine.com/2015/09/https-everywhere-with-nginx-varnish-apache/](https://www.smashingmagazine.com/2015/09/https-everywhere-with-nginx-varnish-apache/)
+
+[https://www.linode.com/docs/websites/varnish/use-varnish-and-nginx-to-serve-wordpress-over-ssl-and-http-on-debian-8](https://www.linode.com/docs/websites/varnish/use-varnish-and-nginx-to-serve-wordpress-over-ssl-and-http-on-debian-8)
