@@ -44,7 +44,9 @@ libxml2 \
 libxml2-dev \
 libcurl4-openssl-dev \
 pkg-config \
-libssl-dev
+libssl-dev \
+libjpeg-dev \
+libpng-dev
 ```
 
 # Curl fix
@@ -103,7 +105,9 @@ export CFLAGS=-O2
 --enable-wddx \
 --with-xsl \
 --enable-zip \
---with-zlib
+--with-zlib \
+--with-png-dir \
+--with-jpeg-dir
 ```
 
 Compile it:
