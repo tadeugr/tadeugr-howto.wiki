@@ -168,3 +168,12 @@ systemctl restart apache2
 ```
 
 Test it out!
+
+If you are running Magento, use:
+[https://github.com/netz98/n98-magerun](https://github.com/netz98/n98-magerun)
+
+And run 
+
+```
+/usr/local/php-5.5.38/bin/php n98-magerun.phar sys:check
+```
