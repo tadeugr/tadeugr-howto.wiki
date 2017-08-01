@@ -42,7 +42,9 @@ libsslcommon2-dev \
 apache2-ssl-dev \
 libxml2 \
 libxml2-dev \
-libcurl4-openssl-dev
+libcurl4-openssl-dev \
+pkg-config \
+libssl-dev
 ```
 
 # Curl fix
@@ -82,7 +84,26 @@ export CFLAGS=-O2
 --with-readline \
 --with-tidy \
 --with-xmlrpc \
---with-xsl
+--with-xsl \
+--enable-calendar \
+--enable-exif \
+--enable-ftp \
+--with-gettext \
+--with-iconv-dir \
+--enable-intl \
+--with-openssl \
+--with-libxml-dir \
+--enable-pcntl \
+--with-pcre-dir \
+--enable-shmop \
+--enable-sockets \
+--enable-sysvmsg \
+--enable-sysvsem \
+--enable-sysvshm \
+--enable-wddx \
+--with-xsl \
+--enable-zip \
+--with-zlib
 ```
 
 Compile it:
