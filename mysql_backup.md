@@ -4,10 +4,10 @@
 USER="USER"
 PASSWORD="PWD123"
 OUTPUT="/home/backup"
-PREFIX="mysql"
 EXT="tar.bz2"
 DELETE_OLD_DAYS=10
 NOW=$(date +%Y-%m-%d__%H-%M)
+PREFIX="${NOW}-mysql-"
 
 echo ""
 echo "START"
@@ -21,7 +21,7 @@ for db in $databases; do
 		echo "Dumping database: $db"
 		echo ""
         
-        dump=$OUTPUT/${PREFIX}_${db}_${NOW}.sql
+        dump=$OUTPUT/${PREFIX}-${db}.sql
         mysqldump --force --opt --user=$USER --password=$PASSWORD --databases $db > $dump
         tar -cjf ${dump}.${EXT} $dump
         rm $dump
@@ -37,4 +37,5 @@ find ${OUTPUT} -iname "${PREFIX}*${EXT}" -mtime +${DELETE_OLD_DAYS} -exec rm {} 
 echo ""
 echo "END"
 echo ""
+
 ```
