@@ -28,6 +28,17 @@ sudo docker run -i -t -p "80:80" -v ${PWD}/app:/app -v ${PWD}/mysql:/var/lib/mys
 ```php
 docker exec -it 7898bb45167a /bin/bash
 ```
+# List volumes
+```bash
+docker inspect -f '{{ .Mounts }}'  $(docker ps -a -q)
+docker inspect -f '{{ .Mounts }}' CONTAINER_ID
+```
+
+# List full commands
+```bash
+docker inspect  -f "{{.Name}} {{.Config.Cmd}}" $(docker ps -a -q)
+docker inspect  -f "{{.Name}} {{.Config.Cmd}}" CONTAINER_ID
+```
 
 # Solve WARNING: Your kernel does not support cgroup swap limit.
 
