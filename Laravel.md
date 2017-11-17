@@ -30,6 +30,20 @@ php artisan make:model Product -m
 
 Edit ```database/migrations/DATE_create_product_table.php```
 
+Apply changes
+
 ```bash
 php artisan migrate
+```
+
+# Create controller
+
+```bash
+php artisan make:controller ProductController --resource
+```
+
+# Start dev server
+
+```bash
+php artisan serve
 ```
