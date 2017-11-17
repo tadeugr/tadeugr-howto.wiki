@@ -47,3 +47,7 @@ php artisan make:controller ProductController --resource
 ```bash
 php artisan serve
 ```
+
+# Tutorial
+
+https://appdividend.com/2017/08/20/laravel-5-5-tutorial-example/
