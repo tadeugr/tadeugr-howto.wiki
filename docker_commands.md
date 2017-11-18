@@ -13,6 +13,17 @@ apt-get -y install docker-engine
 
 Tutorial: https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-16-04
 
+# Post-install
+
+Run docker without sudo
+
+```
+sudo groupadd docker
+sudo usermod -aG docker $USER
+```
+
+Logout and login.
+
 ```bash
 reboot
 ```
