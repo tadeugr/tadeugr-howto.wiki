@@ -12,6 +12,8 @@ ansible all -m ping -u root
 
 # Define key path
 
+In the server:
+
 ```
 ansible all -m ping -u root --private-key=~/.ssh/id_rsa
 ```
