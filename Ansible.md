@@ -24,5 +24,7 @@ ansible all -m apt -a "pkg=nginx state=latest update_cache=true" -u root
 
 # Tutorials
 
+https://github.com/turkenh/ansible-interactive-tutorial
+
 https://serversforhackers.com/c/ansible-installation-and-basics
 
