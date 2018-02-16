@@ -16,3 +16,9 @@ ansible all -m ping -u root
 ansible all -m ping -u root --private-key=~/.ssh/id_rsa
 ```
 
+# Install nginx in all hosts
+
+```
+ansible all -m apt -a "pkg=nginx state=latest update_cache=true" -u root
+```
+
