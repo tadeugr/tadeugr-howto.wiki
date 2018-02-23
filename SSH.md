@@ -3,7 +3,7 @@
 ## Run on local machine
 
 ```
-ssh-keygen -t rsa
+ssh-keygen -t rsa -b 4096
 ```
 
 And copy the key
