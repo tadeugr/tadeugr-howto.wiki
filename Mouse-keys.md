@@ -103,3 +103,9 @@ fi
 Give execution permission
 
 ```chmod +rx /opt/custom-mouse.sh```
+
+## References
+
+https://thecodecentral.com/2013/03/04/use-mouse-buttons-to-perform-copy-paste-in-linux-updated
+
+https://thecodecentral.com/2012/07/27/use-mouse-buttons-to-perform-copy-paste-in-ubuntu#header-1
