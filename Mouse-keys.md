@@ -24,7 +24,7 @@ ButtonPress event, serial 38, synthetic NO, window 0x2c00001,
 
 ## Mouse configuration
 
-Add the following content to ```~/.xbindkeysrc```. If the file does not exists, run ```xbindkeys -d > $HOME/.xbindkeysrc``` to generate a default configuration file.
+Add the following content in the end of ```~/.xbindkeysrc```. If the file does not exists, run ```xbindkeys -d > $HOME/.xbindkeysrc``` to generate a default configuration file.
 
 ```
 "/opt/custom-mouse.sh copy"
