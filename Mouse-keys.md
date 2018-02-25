@@ -19,7 +19,7 @@ For example:
 ```
 ButtonPress event, serial 38, synthetic NO, window 0x2c00001,
     root 0xf6, subw 0x0, time 2419185, (148,14), root:(733,313),
-    state 0x10, **button 1**, same_screen YES
+    state 0x10, ```**button 1**```, same_screen YES
 ```
 
 ## Mouse configuration
@@ -39,6 +39,10 @@ The syntax is:
 "/opt/custom-mouse.sh paste" -----> command
    b:7                       -----> button number
 ```
+
+After every chance you make in this file you have to restart xbindkeys running:
+
+```killall xbindkeys && xbindkeys```
 
 ### Script
 
