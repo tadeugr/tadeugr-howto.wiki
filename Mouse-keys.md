@@ -6,6 +6,22 @@
 sudo apt install xbindkeys xdotool x11-utils
 ```
 
+## Detect your keys
+
+Run
+
+```xev```
+
+Each button you click will be displayed in the console.
+
+For example:
+
+```
+ButtonPress event, serial 38, synthetic NO, window 0x2c00001,
+    root 0xf6, subw 0x0, time 2419185, (148,14), root:(733,313),
+    state 0x10, **button 1**, same_screen YES
+```
+
 ## Mouse configuration
 
 Add the following content to ```~/.xbindkeysrc```. If the file does not exists, run ```xbindkeys -d > $HOME/.xbindkeysrc``` to generate a default configuration file.
@@ -17,6 +33,13 @@ Add the following content to ```~/.xbindkeysrc```. If the file does not exists, 
 "/opt/custom-mouse.sh paste"
    b:7
 ```
+The syntax is:
+
+```
+"/opt/custom-mouse.sh paste" -----> command
+   b:7                       -----> button number
+```
+
 ### Script
 
 Create the file ```/opt/custom-mouse.sh```
