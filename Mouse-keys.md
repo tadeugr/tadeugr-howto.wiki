@@ -28,16 +28,16 @@ Add the following content to ```~/.xbindkeysrc```. If the file does not exists, 
 
 ```
 "/opt/custom-mouse.sh copy"
-   b:6
+   b:9 + Release
  
 "/opt/custom-mouse.sh paste"
-   b:7
+   b:8 + Release
 ```
 The syntax is:
 
 ```
 "/opt/custom-mouse.sh paste" -----> command
-   b:7                       -----> button number
+   b:9 + Release             -----> button number
 ```
 
 After every chance you make in this file you have to restart xbindkeys running:
