@@ -19,7 +19,7 @@ For example:
 ```
 ButtonPress event, serial 38, synthetic NO, window 0x2c00001,
     root 0xf6, subw 0x0, time 2419185, (148,14), root:(733,313),
-    state 0x10, ```**button 1**```, same_screen YES
+    state 0x10, __button 1__, same_screen YES
 ```
 
 ## Mouse configuration
