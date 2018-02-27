@@ -12,5 +12,5 @@ sudo /sbin/swapon /var/swap.0
 Add this line to /etc/fstab:
 
 ```
-echo "/var/swap.1 swap swap defaults 0 0" >> /etc/fstab
+echo "/var/swap.0 swap swap defaults 0 0" >> /etc/fstab
 ```
