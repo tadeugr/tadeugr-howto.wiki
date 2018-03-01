@@ -18,4 +18,5 @@ mv jdk1.8.0_161/ /opt/
 update-alternatives --install /usr/bin/java java /opt/jdk1.8.0_161/bin/java 100
 update-alternatives --install /usr/bin/javac javac /opt/jdk1.8.0_161/bin/javac 100
 update-alternatives --config java
+update-alternatives --config javac
 ```
