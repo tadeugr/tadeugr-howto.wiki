@@ -47,6 +47,12 @@ android update sdk --no-ui --all --filter platform-tools,android-25,extra-androi
 sdkmanager --update
 ```
 
+## Build android project
+
+```
+./gradlew assembleRelease
+```
+
 ## References
 
 http://www.vogella.com/tutorials/JenkinsAndroid/article.html\
